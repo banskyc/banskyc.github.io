@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf8">
+  <title>Paperclock · Conference deadlines</title>
+  <link rel="canonical" href="https://banskyc.site/ddl/">
+  <meta name="description" content="Find paper deadlines, review dates and submission limits for 22 computer science conferences. Switch between Anywhere on Earth and China Standard Time.">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/geist.woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap headrow">
+      <a class="brand" href="#conferences" aria-label="Paperclock home"><img src="assets/mark.svg" alt="" width="34" height="34">Paperclock</a>
+      <nav aria-label="Main">
+        <a href="#conferences" data-nav="conferences" aria-current="page">Conferences</a>
+        <a href="#calendar" data-nav="calendar"><i data-icon="calendar-days"></i>Calendar</a>
+        <a href="#saved" data-nav="saved"><i data-icon="bookmark"></i>Saved<span id="saveCount" hidden></span></a>
+      </nav>
+      <div class="timezone">
+        <span class="clock" id="clock" title="Anywhere on Earth (UTC−12)"><i data-icon="globe"></i><time id="liveTime"></time></span>
+        <div class="switch zones" role="group" aria-label="Time zone">
+          <button type="button" data-zone="AoE" title="Anywhere on Earth (UTC−12)" aria-label="AoE, Anywhere on Earth, UTC minus 12">AoE</button>
+          <button type="button" data-zone="CST" title="China Standard Time (UTC+8)" aria-label="CST, China Standard Time, UTC plus 8">CST</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div class="intro-text">
+        <h1 id="title">Conference deadlines</h1>
+        <div class="byline"><time id="today"></time><span class="dot"></span><span id="count" aria-live="polite"></span></div>
+      </div>
+      <img class="art" src="assets/horizon.svg" width="655" height="162" alt="">
+    </div>
+    <section class="toolbar" aria-label="Search and filter conferences">
+      <div class="search">
+        <i data-icon="search" data-size="19"></i>
+        <input aria-label="Search conferences" id="search" placeholder="Search conferences..." type="search" autocomplete="off" spellcheck="false">
+        <kbd id="shortcut">/</kbd>
+        <button id="clear" aria-label="Clear search" class="iconbutton" hidden><i data-icon="x" data-size="16"></i></button>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="display" id="display"></div>
+    </section>
+    <div id="results" aria-label="Conferences"></div>
+    <noscript>Please enable JavaScript to use Paperclock.</noscript>
+    <footer>
+      <span class="source-info"><a href="/">Le Cheng</a><b>·</b><a href="https://ccfddl.com/" rel="noopener noreferrer" target="_blank">CCFDDL</a><b>·</b><a href="https://aclrollingreview.org/dates" rel="noopener noreferrer" target="_blank">ACL Rolling Review</a></span>
+      <button class="foot-btn" id="info"><i data-icon="info" data-size="15"></i>Dates &amp; sources</button>
+    </footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

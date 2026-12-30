@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {venues,ccfURL,ccfVenue,aoe} from '../../ddl/data.js';
+import {candidates,fromFeed,get,eventDate,eventTime,eventsICS,eventList} from '../../ddl/engine.js';
+import {mergeReviewed} from './calendar.mjs';
+const {editions}=JSON.parse(readFileSync('ddl/catalog.json'));
+const now=Date.parse('2026-12-30T00:00:00Z');
+const cards=filters=>candidates(editions,filters,now,'AoE');
+assert.equal(cards({}).length,Object.keys(venues).length);
+for(const term of ['ACMMM','ACM MM','SIGMM','ACM Multimedia']){
+  const rows=cards({search:term,rank:'A'});
+  assert.deepEqual(rows.map(x=>x.key),['ACMMM']);
+}
+assert.equal(ccfURL('ACMMM',2027),'https://ccfddl.com/venues/cg/acm-mm-2027/');
+const old=editions.find(c=>c.key==='ACMMM' && c.year===2026);
+assert.equal(old.cap,10);
+assert.equal(get(old.rounds[0],'paper').when,aoe('2026-04-01'));
+assert.equal(eventDate(get(old.rounds[0],'paper'),'CST'),'2026-04-02');
+assert.equal(eventTime(get(old.rounds[0],'paper'),'CST'),'19:59 CST');
+assert.equal(eventDate(get(old.rounds[0],'decision'),'CST'),'2026-07-09');
+const prior=editions.filter(c=>c.key!=='ACMMM');
+assert.deepEqual(mergeReviewed(editions,prior),editions);
+assert.throws(()=>mergeReviewed(editions,[{...old,url:'javascript:void(0)'}]));
+assert.throws(()=>fromFeed([],editions));
+const mockFeed=Object.keys(venues).map(key=>({...ccfVenue(key),confs:[]}));
+mockFeed.find(c=>c.title==='ACM MM').confs.push({year:2027,link:'https://2027.acmmm.org/',timezone:'AoE',timeline:[{deadline:'2027-03-20 23:59:59'}]});
+const current=editions.find(c=>c.key==='ACMMM' && c.year===2027);
+const fixture=editions.map(c=>c===current?{...c,rounds:[{name:'Main track',events:[]}]}:c);
+const enriched=fromFeed(mockFeed,fixture).find(c=>c.key==='ACMMM'&&c.year===2027);
+assert.equal(get(enriched.rounds[0],'paper').when,aoe('2027-03-20'));
+assert.equal(enriched.cap,current.cap);
+const events=eventList(editions,{},now,'AoE');
+assert.equal((eventsICS(events,now).match(/BEGIN:VEVENT/g)||[]).length,events.length);
+console.log('Search, source merging, submission limits, timestamps and calendar export passed.');

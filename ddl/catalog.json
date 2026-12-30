@@ -1,0 +1,2140 @@
+{
+  "editions": [
+    {
+      "key": "ACL",
+      "year": 2027,
+      "place": "Kyoto, Japan",
+      "dates": "Aug 17–22, 2027",
+      "url": "https://2027.aclweb.org/",
+      "rounds": [
+        {
+          "name": "January ARR",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2027-01-04T23:59:59-12:00",
+              "approx": false,
+              "label": "ARR paper deadline"
+            },
+            {
+              "type": "registration",
+              "when": "2027-01-06T23:59:59-12:00",
+              "approx": false,
+              "label": "Reviewer registration"
+            },
+            {
+              "type": "checklist",
+              "when": "2027-01-06T23:59:59-12:00",
+              "approx": false,
+              "label": "Responsible NLP checklist"
+            },
+            {
+              "type": "response",
+              "when": "2027-02-14",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-02-18T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "meta",
+              "when": "2027-03-09",
+              "approx": false,
+              "label": "Reviews & meta-reviews"
+            },
+            {
+              "type": "commit",
+              "when": "2027-03-15T23:59:59-12:00",
+              "approx": false,
+              "label": "Commitment deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-05-07",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-05-21T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "labels": {
+            "paper": "ARR paper deadline",
+            "meta": "Reviews & meta-reviews"
+          }
+        }
+      ],
+      "sources": {
+        "Call for papers": "https://2027.aclweb.org/calls/main/",
+        "ARR schedule": "https://aclrollingreview.org/dates",
+        "ARR limits": "https://aclrollingreview.org/sustainable-reviewing-2026"
+      },
+      "cap": 20,
+      "limit": "20 papers per author per ARR cycle, including at most 5 as first or joint first author.",
+      "note": "Each qualified service contributor can support up to two papers per cycle for guaranteed review. Commitment is a separate step after ARR review.",
+      "detail": "The main sessions run Aug 20–22. Feb 14 starts the response window. ARR lists Feb 6 as the reviewers’ internal deadline.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "NAACL",
+      "year": 2027,
+      "place": "San Francisco, USA",
+      "dates": "Jun 1–5, 2027",
+      "url": "https://2027.naacl.org/",
+      "rounds": [
+        {
+          "name": "October ARR",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-10-12T23:59:59-12:00",
+              "approx": false,
+              "label": "ARR paper deadline"
+            },
+            {
+              "type": "registration",
+              "when": "2026-10-14T23:59:59-12:00",
+              "approx": false,
+              "label": "Reviewer registration"
+            },
+            {
+              "type": "response",
+              "when": "2026-11-24",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-11-30T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "meta",
+              "when": "2026-12-18",
+              "approx": false,
+              "label": "Meta-reviews released"
+            },
+            {
+              "type": "commit",
+              "when": "2026-12-23T23:59:59-12:00",
+              "approx": false,
+              "label": "Commitment deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-02-10",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-03-03T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "labels": {
+            "paper": "ARR paper deadline"
+          }
+        }
+      ],
+      "sources": {
+        "Call for papers": "https://2027.naacl.org/calls/main_conference_papers/",
+        "ARR schedule": "https://aclrollingreview.org/dates",
+        "ARR limits": "https://aclrollingreview.org/sustainable-reviewing-2026"
+      },
+      "cap": 20,
+      "limit": "20 papers per author per ARR cycle, including at most 5 as first or joint first author.",
+      "note": "Each qualified service contributor can support up to two papers per cycle for guaranteed review. Commitment is a separate step after ARR review.",
+      "detail": "The October cycle follows the ARR schedule. The NAACL main call lists Dec 18, 2026 for meta-reviews.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "EMNLP",
+      "year": 2027,
+      "place": "Riviera Maya, Mexico",
+      "dates": "Nov 2–7, 2027",
+      "url": "https://2027.emnlp.org/",
+      "rounds": [
+        {
+          "name": "April ARR",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2027-04-05T23:59:59-12:00",
+              "approx": false,
+              "label": "ARR paper deadline"
+            }
+          ],
+          "labels": {
+            "paper": "ARR paper deadline"
+          }
+        }
+      ],
+      "sources": {
+        "ARR schedule": "https://aclrollingreview.org/dates",
+        "ARR limits": "https://aclrollingreview.org/sustainable-reviewing-2026"
+      },
+      "cap": 20,
+      "limit": "20 papers per author per ARR cycle, including at most 5 as first or joint first author.",
+      "note": "Each qualified service contributor can support up to two papers per cycle for guaranteed review. Commitment is a separate step after ARR review.",
+      "detail": "The venue is Barceló Maya Riviera. The conference lists April 5 for ARR submission. Response, commitment and decision dates are pending.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "ICML",
+      "year": 2027,
+      "place": "Rio de Janeiro, Brazil",
+      "dates": "Jul 31 – Aug 6, 2027",
+      "url": "https://icml.cc/Conferences/2027/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-14T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-22T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "fees",
+              "when": "2027-01-28T23:59:59-12:00",
+              "approx": false,
+              "label": "Submission fee due"
+            },
+            {
+              "type": "stage",
+              "when": "2027-02-23",
+              "approx": false,
+              "label": "First-stage rejections"
+            },
+            {
+              "type": "discussion",
+              "when": "2027-04-07",
+              "approx": false,
+              "label": "Discussion opens"
+            },
+            {
+              "type": "close",
+              "when": "2027-04-13",
+              "approx": false,
+              "label": "Discussion ends"
+            },
+            {
+              "type": "decision",
+              "when": "2027-05-03",
+              "approx": false,
+              "label": "Decision"
+            }
+          ],
+          "labels": {
+            "stage": "First-stage rejections"
+          }
+        }
+      ],
+      "sources": {
+        "Call for papers": "https://icml.cc/Conferences/2027/CallForPapers",
+        "Important dates": "https://icml.cc/Conferences/2027/Dates",
+        "Review schedule": "https://icml.cc/Conferences/2027/ReviewerInstructions"
+      },
+      "cap": 20,
+      "limit": "20 papers per author, including coauthored submissions. Authors ineligible to review may appear on at most 2.",
+      "fee": "US$20 per paper. Eligible teams can request a US$10 rate or a waiver. Pay through OpenReview by Jan 28 AoE.",
+      "note": "Each author can be on only one paper without an eligible reviewer. Three or more submissions require program committee service.",
+      "detail": "The main conference runs Aug 2–4. April 7 is the discussion start. A separate review release date has yet to be confirmed.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "ICLR",
+      "year": 2027,
+      "place": "San Francisco, USA",
+      "dates": "Apr 26–30, 2027",
+      "url": "https://iclr.cc/Conferences/2027/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-09-18T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-09-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "reviews",
+              "when": "2026-11-05",
+              "approx": false,
+              "label": "Reviews released"
+            },
+            {
+              "type": "discussion",
+              "when": "2026-11-05",
+              "approx": false,
+              "label": "Discussion opens"
+            },
+            {
+              "type": "close",
+              "when": "2026-11-18",
+              "approx": false,
+              "label": "Discussion ends"
+            },
+            {
+              "type": "decision",
+              "when": "2026-12-16",
+              "approx": false,
+              "label": "Decision"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Call for papers": "https://iclr.cc/Conferences/2027/CallForPapers",
+        "Author guidelines": "https://iclr.cc/Conferences/2027/AuthorGuidelines"
+      },
+      "cap": 20,
+      "limit": "20 papers per author. At most one may lack an eligible reciprocal reviewer.",
+      "note": "Authors on 3 or more papers must review unless exempt. Main sessions run Apr 26–28.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "NeurIPS",
+      "year": 2027,
+      "place": "Europe · City TBA",
+      "dates": "",
+      "url": "https://neurips.cc/Conferences/FutureMeetings",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {
+        "Conference series": "https://neurips.cc/",
+        "OpenReview update": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/"
+      },
+      "pending": true,
+      "detail": "The future meetings page lists Europe. The city, full schedule and submission rules are pending.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "NeurIPS",
+      "year": 2026,
+      "place": "Sydney, Atlanta & Paris",
+      "dates": "Dec 2026",
+      "url": "https://neurips.cc/Conferences/2026",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-05-04T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-05-06T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "reviews",
+              "when": "2026-07-22",
+              "approx": false,
+              "label": "Reviews released"
+            },
+            {
+              "type": "discussion",
+              "when": "2026-07-27",
+              "approx": false,
+              "label": "Discussion opens"
+            },
+            {
+              "type": "close",
+              "when": "2026-08-03",
+              "approx": false,
+              "label": "Discussion ends"
+            },
+            {
+              "type": "decision",
+              "when": "2026-09-24",
+              "approx": false,
+              "label": "Decision"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Important dates": "https://neurips.cc/Conferences/2026/Dates",
+        "Call for papers": "https://neurips.cc/Conferences/2026/CallForPapers"
+      },
+      "detail": "Main sessions ran Dec 8–10 in Sydney, Australia, and Dec 9–11 in Atlanta, USA and Paris, France.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "COLM",
+      "year": 2027,
+      "place": "",
+      "dates": "",
+      "url": "https://colm.cc/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {},
+      "pending": true,
+      "detail": "The next call and venue are pending. COLM has no CCF A or B listing in the current catalog.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "COLM",
+      "year": 2026,
+      "place": "San Francisco, USA",
+      "dates": "Oct 6–9, 2026",
+      "url": "https://colm.cc/Conferences/2026",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-03-26T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-03-31T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-05-22",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-06-08T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2026-07-08",
+              "approx": false,
+              "label": "Decision"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Call for papers": "https://colm.cc/Conferences/2026/CallForPapers"
+      },
+      "cap": 25,
+      "limit": "25 papers per author for the 2026 edition.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "VLDB",
+      "year": 2027,
+      "place": "Athens, Greece",
+      "dates": "Aug 23–27, 2027",
+      "url": "https://www.vldb.org/2027/",
+      "rounds": [
+        {
+          "name": "Apr 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-03-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-04-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-05-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "May 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-04-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-05-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-06-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Jun 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-05-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-06-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-07-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Jul 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-06-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-07-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-08-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Aug 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-07-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-08-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-09-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Sep 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-08-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-09-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-10-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Oct 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-09-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-10-01T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-11-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Nov 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-10-25T17:00:00-07:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-11-01T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2026-12-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Dec 2026",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-11-25T17:00:00-08:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-12-01T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2027-01-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Jan 2027",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-12-25T17:00:00-08:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-01T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2027-02-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Feb 2027",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-25T17:00:00-08:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-02-01T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2027-03-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        },
+        {
+          "name": "Mar 2027",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-02-25T17:00:00-08:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-03-01T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "initial",
+              "when": "2027-04-15",
+              "approx": true,
+              "label": "Reviews & initial decision"
+            }
+          ],
+          "labels": {
+            "initial": "Reviews & initial decision"
+          }
+        }
+      ],
+      "sources": {
+        "Submission guidelines": "https://www.vldb.org/2027/submission-guidelines.html",
+        "Important dates": "https://www.vldb.org/2027/important-dates.html",
+        "Research track": "https://www.vldb.org/2027/call-for-research-track.html"
+      },
+      "cap": 2,
+      "unit": "month",
+      "limit": "2 papers per author per month and 12 across PVLDB volume 20. Withdrawn submissions do not count toward the annual total.",
+      "group": "cycle",
+      "note": "An abstract is mandatory by the 25th of the preceding month. Submissions close at 17:00 Pacific time. Initial reviews usually arrive on the 15th of the following month.",
+      "detail": "The first decision can request a revision. Papers accepted after July 1, 2027 roll over to VLDB 2028.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "VLDB",
+      "year": 2028,
+      "place": "Marrakech, Morocco",
+      "dates": "Aug 28 – Sep 1, 2028",
+      "url": "https://www.vldb.org/2028/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {
+        "Important dates": "https://www.vldb.org/2028/important-dates.html"
+      },
+      "detail": "The next volume’s deadlines and author limits are pending.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "ICDE",
+      "year": 2027,
+      "place": "Copenhagen, Denmark",
+      "dates": "May 17–21, 2027",
+      "url": "https://icde2027.github.io/",
+      "rounds": [
+        {
+          "name": "Round 1",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-06-11T17:00:00-07:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-08-08",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-08-15T17:00:00-07:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2026-09-10",
+              "approx": true,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2026-10-10T17:00:00-07:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ]
+        },
+        {
+          "name": "Round 2",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-11-11T17:00:00-08:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-01-08",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-01-15T17:00:00-08:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2027-02-10",
+              "approx": true,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-03-10T17:00:00-08:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Research track": "https://icde2027.github.io/cf-research-papers.html",
+        "Submission guidelines": "https://icde2027.github.io/submission-guidelines.html",
+        "Important dates": "https://icde2027.github.io/important-dates.html"
+      },
+      "cap": 5,
+      "unit": "round",
+      "limit": "5 papers per author per round, combining regular and EAB research papers.",
+      "note": "Deadlines use 17:00 Pacific time. Both notification dates are approximate. Rejected papers have a one-year wait before resubmission.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "SIGMOD",
+      "year": 2028,
+      "place": "Seoul, South Korea",
+      "dates": "Jun 17–23, 2028",
+      "url": "https://2028.sigmod.org/",
+      "rounds": [
+        {
+          "name": "Round 1",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-03-16",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-03-23T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2027-04-25",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2027-05-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-06-18",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 2",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-04-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2027-04-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-06-14",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-06-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2027-07-28",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2027-08-27T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-09-20",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 3",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-07-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2027-07-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-09-13",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-09-20T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2027-10-23",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2027-11-22T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-12-16",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 4",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-10-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2027-10-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-12-14",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-12-21T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2028-01-23",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2028-02-22T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2028-03-17",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        }
+      ],
+      "sources": {
+        "Research call": "https://2028.sigmod.org/calls/sigmod-research/"
+      },
+      "cap": 3,
+      "unit": "round",
+      "limit": "3 papers per author in any one round and 10 total across all four research rounds.",
+      "note": "Register the abstract and declare conflicts one week before the paper deadline. Authors with three submissions in a round may need to serve on the PC to keep their third paper eligible.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "SIGMOD",
+      "year": 2027,
+      "place": "Huntington Beach, USA",
+      "dates": "Jun 13–18, 2027",
+      "url": "https://2027.sigmod.org/",
+      "rounds": [
+        {
+          "name": "Round 1",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-01-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2026-01-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-03-10",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-03-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2026-04-19",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2026-05-19T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-06-12",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 2",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-04-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2026-04-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-06-10",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-06-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2026-07-19",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2026-08-19T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-09-12",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 3",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-07-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2026-07-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-09-10",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-09-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2026-10-19",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2026-11-19T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-12-12",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        },
+        {
+          "name": "Round 4",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-10-10T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract & conflicts"
+            },
+            {
+              "type": "paper",
+              "when": "2026-10-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-12-10",
+              "approx": false,
+              "label": "Author feedback opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-12-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Author feedback closes"
+            },
+            {
+              "type": "initial",
+              "when": "2027-01-19",
+              "approx": false,
+              "label": "Accept, reject or revise"
+            },
+            {
+              "type": "revision",
+              "when": "2027-02-19T23:59:59-12:00",
+              "approx": false,
+              "label": "Revision deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-03-12",
+              "approx": false,
+              "label": "Final decision"
+            }
+          ],
+          "labels": {
+            "abstract": "Abstract & conflicts",
+            "response": "Author feedback opens",
+            "end": "Author feedback closes",
+            "initial": "Accept, reject or revise",
+            "decision": "Final decision"
+          }
+        }
+      ],
+      "sources": {
+        "Research call": "https://2027.sigmod.org/calls_papers_sigmod_research.shtml",
+        "Important dates": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+      },
+      "cap": 10,
+      "limit": "10 papers per author across the four research rounds in the 2027 edition.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "KDD",
+      "year": 2027,
+      "place": "San Jose, USA",
+      "dates": "Aug 1–5, 2027",
+      "url": "https://kdd2027.kdd.org/",
+      "rounds": [
+        {
+          "name": "Cycle 1",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-07-19T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-07-26T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-09-29",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-10-13T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2026-11-14",
+              "approx": false,
+              "label": "Decision"
+            }
+          ],
+          "cap": 7,
+          "limit": "7 research submissions per author in Cycle 1."
+        },
+        {
+          "name": "Cycle 2",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-18T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2027-03-22",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-04-04T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2027-05-03",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-05-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "cap": 5,
+          "limit": "5 papers per author in Cycle 2. Authors without a previous top-tier conference publication may submit only 1."
+        }
+      ],
+      "sources": {
+        "Research call": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+        "FAQ": "https://kdd2027.kdd.org/frequently-asked-questions/"
+      },
+      "unit": "cycle",
+      "group": "cycle",
+      "note": "The research track allows 8 content pages. A revision from the previous cycle needs a “Resubmit” decision and a summary of changes.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "SIGIR",
+      "year": 2027,
+      "place": "San Jose, USA",
+      "dates": "Jul 19–24, 2027",
+      "url": "https://sigir2027.org/",
+      "rounds": [
+        {
+          "name": "Full papers",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-14T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-21T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-04-05",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-04-30T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "9 content pages. Each paper nominates a qualified reviewer. A person can be nominated twice."
+        },
+        {
+          "name": "Short papers",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-30T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-02-04T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-04-19",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-05-14T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "Up to 4 pages of content, excluding references."
+        }
+      ],
+      "sources": {
+        "Full papers": "https://sigir2027.org/pages/submit-full.html",
+        "Short papers": "https://sigir2027.org/pages/submit-short.html",
+        "Policies": "https://sigir2027.org/pages/policies.html"
+      },
+      "group": "track",
+      "detail": "Main sessions run Jul 20–22. The listed conference span includes workshops.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "WWW",
+      "year": 2027,
+      "place": "Dublin, Ireland",
+      "dates": "May 10–14, 2027",
+      "url": "https://www2027.thewebconf.org/",
+      "rounds": [
+        {
+          "name": "Long papers",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-10-18T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-10-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "reviews",
+              "when": "2026-12-15",
+              "approx": false,
+              "label": "Reviews released"
+            },
+            {
+              "type": "response",
+              "when": "2026-12-15",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-12-20T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2027-01-04",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-01-31T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "Up to 8 content pages and 12 pages in total."
+        },
+        {
+          "name": "Short papers",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-11-09T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-11-16T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-01-04",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-01-31T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "4 pages in total, including references and any appendix."
+        }
+      ],
+      "sources": {
+        "Research call": "https://www2027.thewebconf.org/research-track-papers/",
+        "Important dates": "https://www2027.thewebconf.org/important-dates/"
+      },
+      "cap": 7,
+      "unit": "type",
+      "group": "track",
+      "limit": "7 papers per author for each submission type. Long and short papers count separately.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "WSDM",
+      "year": 2027,
+      "place": "Hong Kong, China",
+      "dates": "Feb 15–19, 2027",
+      "url": "https://www.wsdm-conference.org/2027/",
+      "rounds": [
+        {
+          "name": "Full papers",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-08-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-08-24T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-11-02",
+              "approx": false,
+              "label": "Decision"
+            }
+          ]
+        },
+        {
+          "name": "Short papers",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-11-17T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-12-19",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-01-03T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "The short paper call moved notification from Dec 18 to Dec 19."
+        }
+      ],
+      "sources": {
+        "Full papers": "https://www.wsdm-conference.org/2027/cffp.html",
+        "Short papers": "https://www.wsdm-conference.org/2027/cfsp.html"
+      },
+      "cap": 10,
+      "unit": "type",
+      "group": "track",
+      "limit": "10 full papers and 10 short papers per author. The two limits are independent.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "CIKM",
+      "year": 2027,
+      "place": "Sydney, Australia",
+      "dates": "Nov 1–5, 2027",
+      "url": "https://cikm2027.org/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {},
+      "detail": "The conference will take place at the International Convention Centre Sydney. Research submission dates are pending.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "WISE",
+      "year": 2027,
+      "place": "Hangzhou, China",
+      "dates": "Nov 1–5, 2027",
+      "url": "https://www.wise-conferences.org/2027/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {
+        "Official call for papers": "https://www.wise-conferences.org/2027/call-for-papers.html",
+        "Conference site": "https://www.wise-conferences.org/2027/"
+      },
+      "detail": "The official WISE 2027 call currently marks the abstract, paper, notification and camera-ready dates as to be announced; no tentative dates are used in the countdown.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "DASFAA",
+      "year": 2027,
+      "place": "Shenyang, China",
+      "dates": "May 27–30, 2027",
+      "url": "https://dasfaa2027.github.io/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-11-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-02-04",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-02-20T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Research track": "https://dasfaa2027.github.io/CallforResearchTrack/list.htm"
+      },
+      "note": "Research papers can be up to 16 pages including references. The notification date moved from Jan 25 to Feb 4.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "IJCAI",
+      "year": 2027,
+      "place": "Kyoto, Japan",
+      "dates": "Aug 7–13, 2027",
+      "url": "https://2027.ijcai.org/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-01-04T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-01-11T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "fees",
+              "when": "2027-01-18T23:59:59-12:00",
+              "approx": false,
+              "label": "Submission fee due"
+            },
+            {
+              "type": "stage",
+              "when": "2027-02-25",
+              "approx": false,
+              "label": "Summary rejections"
+            },
+            {
+              "type": "response",
+              "when": "2027-03-30",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-04-02T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2027-04-21",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-05-07T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "labels": {
+            "stage": "Summary rejections"
+          }
+        }
+      ],
+      "sources": {
+        "Main track": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+        "Submission rules": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+        "Fee policy": "https://2027.ijcai.org/primary-paper-initiative/"
+      },
+      "cap": 8,
+      "limit": "8 submissions per author across the main and special tracks combined.",
+      "fee": "US$100 per paper. The fee is waived when none of the authors appears on another IJCAI 2027 submission.",
+      "note": "An abstract is mandatory. Finalize author details by the paper deadline. The main track allows 7 content pages plus 2 for references.",
+      "detail": "The separate satellite event takes place Aug 15–17 in Hengqin, China.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "AAAI",
+      "year": 2027,
+      "place": "Montréal, Canada",
+      "dates": "Feb 16–23, 2027",
+      "url": "https://aaai.org/conference/aaai/aaai-27/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-07-21T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-07-28T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "supplement",
+              "when": "2026-07-31T23:59:59-12:00",
+              "approx": false,
+              "label": "Supplementary material"
+            },
+            {
+              "type": "stage",
+              "when": "2026-09-24",
+              "approx": false,
+              "label": "First-stage rejections"
+            },
+            {
+              "type": "response",
+              "when": "2026-10-24",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-10-31T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2026-11-30",
+              "approx": false,
+              "label": "Decision"
+            }
+          ],
+          "labels": {
+            "stage": "First-stage rejections"
+          }
+        }
+      ],
+      "sources": {
+        "Submission instructions": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/"
+      },
+      "cap": 10,
+      "limit": "10 technical-track papers per author. AI Alignment and AI for Social Impact are excluded from this count.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "ECAI",
+      "year": 2027,
+      "place": "Athens, Greece",
+      "dates": "Oct 2–7, 2027",
+      "url": "https://ecai2027.org/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2027-04-26T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2027-04-30T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "stage",
+              "when": "2027-06-11",
+              "approx": false,
+              "label": "First-stage decision"
+            },
+            {
+              "type": "response",
+              "when": "2027-06-26",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2027-06-30T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2027-07-16",
+              "approx": false,
+              "label": "Decision"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "Main track": "https://ecai2027.org/calls/main-track.html"
+      },
+      "cap": 5,
+      "limit": "At most 5 as a coauthor and at most 3 as the lead author.",
+      "note": "The main track permits 7 content pages and 2 pages of references. Main sessions run Oct 4–7.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "AAMAS",
+      "year": 2027,
+      "place": "JW Marriott Hotel, Hanoi, Vietnam",
+      "dates": "May 3–7, 2027",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-10-01T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-10-08T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "response",
+              "when": "2026-11-20",
+              "approx": false,
+              "label": "Author response opens"
+            },
+            {
+              "type": "end",
+              "when": "2026-11-24T23:59:59-12:00",
+              "approx": false,
+              "label": "Author response closes"
+            },
+            {
+              "type": "decision",
+              "when": "2026-12-21",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-01-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "Nominate a qualified reviewer at abstract submission or claim an exemption."
+        },
+        {
+          "name": "AAAI fast track",
+          "events": [
+            {
+              "type": "paper",
+              "when": "2026-12-11T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2027-02-01",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2027-02-11T23:59:59-12:00",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "note": "Restricted to eligible revised, unaccepted AAAI-27 main technical papers. All human scores must be 5 or higher."
+        }
+      ],
+      "sources": {
+        "Main track": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
+        "AAAI fast track": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/",
+        "Review policy": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/reciprocal-reviewer-policy/"
+      },
+      "group": "track",
+      "detail": "The official site lists JW Marriott Hotel as the venue. Papers not selected for the Proceedings are automatically considered for the archival Findings of AAMAS 2027 unless authors opt out.",
+      "checked": "2026-12-29"
+    },
+    {
+      "key": "ACMMM",
+      "year": 2027,
+      "place": "Hong Kong, China",
+      "dates": "Nov 8–12, 2027",
+      "url": "https://2027.acmmm.org/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": []
+        }
+      ],
+      "sources": {
+        "ACM Multimedia 2027": "https://2027.acmmm.org/"
+      },
+      "checked": "2026-12-30",
+      "detail": "The conference will take place at AsiaWorld-Expo in Hong Kong. The 2026 submission rules apply only to that edition.",
+      "fee": "Not yet announced for 2027."
+    },
+    {
+      "key": "ACMMM",
+      "year": 2026,
+      "place": "Rio de Janeiro, Brazil",
+      "dates": "Nov 10–14, 2026",
+      "url": "https://2026.acmmm.org/",
+      "rounds": [
+        {
+          "name": "Main track",
+          "events": [
+            {
+              "type": "abstract",
+              "when": "2026-03-25T23:59:59-12:00",
+              "approx": false,
+              "label": "Abstract deadline"
+            },
+            {
+              "type": "paper",
+              "when": "2026-04-01T23:59:59-12:00",
+              "approx": false,
+              "label": "Paper deadline"
+            },
+            {
+              "type": "supplement",
+              "when": "2026-04-08T23:59:59-12:00",
+              "approx": false,
+              "label": "Supplementary material"
+            },
+            {
+              "type": "end",
+              "when": "2026-06-04",
+              "approx": false,
+              "label": "Rebuttal deadline"
+            },
+            {
+              "type": "decision",
+              "when": "2026-07-09",
+              "approx": false,
+              "label": "Decision"
+            },
+            {
+              "type": "camera",
+              "when": "2026-08-06",
+              "approx": false,
+              "label": "Camera-ready deadline"
+            }
+          ],
+          "labels": {
+            "end": "Rebuttal deadline"
+          }
+        }
+      ],
+      "sources": {
+        "Important dates": "https://2026.acmmm.org/site/important-dates.html",
+        "Technical paper rules": "https://2026.acmmm.org/site/cfp-guidelines.html"
+      },
+      "checked": "2026-12-30",
+      "cap": 10,
+      "limit": "10 papers per author across the Technical, Brave New Ideas and Datasets tracks combined in 2026.",
+      "note": "Submissions after the first 10 by submission ID were desk-rejected, even if an earlier submission was rejected for another reason.",
+      "detail": "The official Important Dates page lists July 9 for notification. The original call listed July 7."
+    }
+  ],
+  "cached": [],
+  "ccfChecked": "2026-12-29"
+}
