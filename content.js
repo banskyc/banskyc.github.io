@@ -14,7 +14,7 @@ window.siteContent = {
   cv: "",
   // bio 支持链接、加粗等简单 HTML；其他字段使用纯文本。
   bio: [
-    "I am a Ph.D. student in AI Thrust, Information Hub at <a href='https://www.hkust-gz.edu.cn/' target='_blank' rel='noopener noreferrer'>HKUST(GZ)</a>, supervised by <a href='https://personal.hkust-gz.edu.cn/Chenlei/' target='_blank' rel='noopener noreferrer'>Prof. Lei Chen</a>. Previously, I received my master’s and bachelor’s degrees from South China Normal University, where I was supervised by <a href='http://www.shuangyin.li/' target='_blank' rel='noopener noreferrer'>Prof. Shuangyin Li</a> during my master’s studies."
+    "I am a Ph.D. student in AI Thrust, Information Hub at <a href='https://www.hkust-gz.edu.cn/' target='_blank' rel='noopener noreferrer'>HKUST(GZ)</a>, supervised by <a href='https://personal.hkust-gz.edu.cn/Chenlei/' target='_blank' rel='noopener noreferrer'>Prof. Lei Chen</a>. Previously, I received my master’s and bachelor’s degrees from South China Normal University, where I was supervised by <a href='https://www.shuangyinli.cn/' target='_blank' rel='noopener noreferrer'>Prof. Shuangyin Li</a> during my master’s studies."
   ],
   researchSummary: "My current research focuses on knowledge conflicts and multi-agent system optimization. My long-term research interests include retrieval-augmented generation (RAG), data augmentation, and intelligent question-answering systems.",
   // 清空 news 数组即可隐藏 News 区块。
